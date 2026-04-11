@@ -1,0 +1,15 @@
+torch
+torchvision
+timm
+pandas
+numpy
+scikit-learn
+Pillow
+opencv-python
+matplotlib
+seaborn
+tqdm
+python-dotenv
+fastapi
+uvicorn
+python-multipart
